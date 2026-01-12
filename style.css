@@ -1,0 +1,7 @@
+body { font-family: Arial; background:#f5f6fa; margin:0; padding:20px }
+header { background:#6c5ce7; color:white; padding:15px }
+input, select, button { padding:10px; margin:5px }
+.login-page { display:flex; justify-content:center; align-items:center; height:100vh }
+.login-box { background:white; padding:30px; border-radius:10px }
+.card { background:white; padding:15px; margin:10px; border-radius:8px; display:inline-block }
+.error { color:red }

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>Naif Hatchery Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h2>نايف هاتشري | Naif Hatchery</h2>
+  <button id="logoutBtn">خروج</button>
+</header>
+
+<section class="stats">
+  <div class="card">إجمالي البيض: <span id="totalEggs">0</span></div>
+  <div class="card">إجمالي الصيصان: <span id="totalChicks">0</span></div>
+  <div class="card">نسبة الفقس: <span id="totalRate">0%</span></div>
+</section>
+
+<h3>إضافة دفعة بيض</h3>
+<input id="station" placeholder="اسم المحطة">
+<select id="type">
+  <option value="local">محطة</option>
+  <option value="import">مستورد</option>
+</select>
+<input id="eggs" placeholder="عدد البيض">
+<input id="chicks" placeholder="عدد الصيصان">
+<button id="addBatch">إضافة الدفعة</button>
+
+<table>
+<thead>
+<tr><th>المحطة</th><th>النوع</th><th>بيض</th><th>صيصان</th><th>% الفقس</th></tr>
+</thead>
+<tbody id="batchTable"></tbody>
+</table>
+
+<script type="module" src="hatchery.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>Naif Hatchery | تسجيل الدخول</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="login-page">
+
+<div class="login-box">
+  <h2>نايف هاتشري</h2>
+  <p>Naif Hatchery Management System</p>
+
+  <label>البريد الإلكتروني</label>
+  <input type="email" id="email" placeholder="Email">
+
+  <label>كلمة المرور</label>
+  <input type="password" id="password" placeholder="Password">
+
+  <button id="loginBtn">دخول | Login</button>
+
+  <p id="loginError" class="error"></p>
+</div>
+
+<script type="module" src="firebase.js"></script>
+<script type="module" src="auth.js"></script>
+
+</body>
+</html>
